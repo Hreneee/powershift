@@ -19,7 +19,7 @@ forecast:
 
 data:
   acquisition_start: "2020-11-01"
-  acquisition_end: "2025-11-30"
+  acquisition_end: "2026-11-30"
 
 splits:
   training:
