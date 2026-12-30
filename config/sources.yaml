@@ -2,17 +2,23 @@ sources:
   prices:
     name: NYISO Day-Ahead Zonal LBMP
     url: https://mis.nyiso.com/public/P-2Alist.htm
+    archive_url: "https://mis.nyiso.com/public/csv/damlbmp/{month}01damlbmp_zone_csv.zip"
+    daily_filename: "{day}damlbmp_zone.csv"
     frequency: hourly
     unit: USD/MWh
 
   demand:
     name: NYISO ISO Load Forecast
-    url: https://oasis.nyiso.com/ISO_LF
+    url: https://mis.nyiso.com/public/P-7list.htm
+    archive_url: "https://mis.nyiso.com/public/csv/isolf/{month}01isolf_csv.zip"
+    daily_filename: "{day}isolf.csv"
     frequency: hourly
     unit: MW
 
   solar:
     name: NYISO BTM Day Ahead Zonal Forecast
     url: https://mis.nyiso.com/public/P-70Blist.htm
+    archive_url: "https://mis.nyiso.com/public/csv/btmdaforecast/{month}01btmdaforecast_csv.zip"
+    daily_filename: "{day}btmdaforecast.csv"
     frequency: hourly
     unit: MW

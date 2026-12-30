@@ -1,3 +1,37 @@
+project:
+  name: PowerShift
+  market: NYISO
+  timezone: America/New_York
+
+zones:
+  - code: J
+    name: N.Y.C.
+  - code: K
+    name: LONGIL
+  - code: A
+    name: WEST
+
+forecast:
+  market_type: day_ahead
+  horizon_hours: 24
+  decision_cutoff: "05:00"
+  decision_day_offset: -1
+
+data:
+  acquisition_start: "2020-11-01"
+  acquisition_end: "2025-11-30"
+
+splits:
+  training:
+    start: "2020-12-01"
+    end: "2023-11-30"
+  validation:
+    start: "2023-12-01"
+    end: "2024-11-30"
+  testing:
+    start: "2024-12-01"
+    end: "2026-11-30"
+
 models:
   naive:
     enabled: true
