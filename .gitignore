@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+connections.toml
+*.pem
+*.p8
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Trained models and checkpoints
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.pt
+
+# Local system files
+.DS_Store

@@ -1,0 +1,23 @@
+models:
+  naive:
+    enabled: true
+    method: similar_day
+    role: baseline
+
+  lear:
+    enabled: true
+    calibration_windows_days: [56, 84, 1092, 1456] # 8 weeks, 12 weeks, 3 years, 4 years
+    ensemble: true
+
+  dnn:
+    enabled: true
+    calibration_window_days: 1456
+    hyperparameter_optimization: TPE
+
+evaluation:
+  baseline_model: naive
+  metrics:
+    - MAE
+    - rMAE
+    - RMSE
+  statistical_test: Giacomini-White
